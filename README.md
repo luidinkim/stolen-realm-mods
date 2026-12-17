@@ -1,6 +1,10 @@
 # Stolen Realm Mod Manager
 
-**[매니저 다운로드 · Download for Windows x64](https://github.com/luidinkim/stolen-realm-mods/releases/latest/download/StolenRealmModManager.exe)**
+## [⬇ 모드 매니저 바로 다운로드 · Download for Windows x64](https://github.com/luidinkim/stolen-realm-mods/releases/latest/download/StolenRealmModManager.exe)
+
+**`StolenRealmModManager.exe` 하나만 받으세요.** 로그인과 ZIP 압축 해제 없이 바로 실행할 수 있습니다.
+
+**Run the EXE to install or update.** No GitHub sign-in or separate ZIP required.
 
 [최신 릴리스 · Latest release](https://github.com/luidinkim/stolen-realm-mods/releases/latest) · [모든 버전 · All releases](https://github.com/luidinkim/stolen-realm-mods/releases) · [English](#english)
 

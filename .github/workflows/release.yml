@@ -71,6 +71,11 @@ jobs:
           sections = re.fullmatch(r'## English\n(.+?)\n## 한국어\n(.+)', notes, re.S)
           require(sections and re.search('[A-Za-z]', sections[1]) and re.search('[가-힣]', sections[2]),
                   'English and Korean release notes are required.')
+          manager_url = f'https://github.com/{repo}/releases/download/{tag}/{names[0]}'
+          notes = (f'## [⬇ 모드 매니저 바로 다운로드 · Download for Windows x64]({manager_url})\n\n'
+                   '프로그램 하나만 받으면 됩니다. 별도 ZIP은 필요 없습니다.  \n'
+                   'Run StolenRealmModManager.exe to install or update. No separate ZIP required.\n\n'
+                   + notes)
 
           def api(path, method='GET', **body):
               cmd = ['gh', 'api', f'repos/{repo}/{path}', '--method', method]
