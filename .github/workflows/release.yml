@@ -72,8 +72,10 @@ jobs:
           require(sections and re.search('[A-Za-z]', sections[1]) and re.search('[가-힣]', sections[2]),
                   'English and Korean release notes are required.')
           manager_url = f'https://github.com/{repo}/releases/download/{tag}/{names[0]}'
-          notes = (f'## [⬇ 모드 매니저 바로 다운로드 · Download for Windows x64]({manager_url})\n\n'
-                   '프로그램 하나만 받으면 됩니다. 별도 ZIP은 필요 없습니다.  \n'
+          badge_url = f'https://raw.githubusercontent.com/{repo}/main/.github/assets/download.png'
+          notes = (f'<a href="{manager_url}"><img src="{badge_url}" width="300" height="60" '
+                   'alt="모드 매니저 다운로드 · Download for Windows x64"></a>\n\n'
+                   f'[StolenRealmModManager.exe]({manager_url}) 하나만 받으세요. 별도 ZIP은 필요 없습니다.  \n'
                    'Run StolenRealmModManager.exe to install or update. No separate ZIP required.\n\n'
                    + notes)
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60" role="img" aria-labelledby="title">
+  <title id="title">모드 매니저 다운로드 · Download for Windows x64</title>
+  <rect width="300" height="60" rx="9" fill="#3055C7"/>
+  <path d="M9 0h51v60H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9Z" fill="#192847"/>
+  <path d="M60 1v58" stroke="#88aeff" stroke-opacity=".42"/>
+  <rect x=".5" y=".5" width="299" height="59" rx="8.5" stroke="white" stroke-opacity=".16" fill="none"/>
+  <g transform="translate(6 6) scale(2)" shape-rendering="crispEdges">
+    <path fill="#8cb8ff" d="M20 2h2v4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H9v-1H8v-1H7v-1H6v-1h1v-1h1v-1h1v-1h1V9h1V8h1V7h1V6h1V5h1V4h1V3h1V2Z"/>
+    <path fill="#f3fbff" d="M18 2h4v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H8v-1H7v-1h1v-1h1v-1h1v-1h1V9h1V8h1V7h1V6h1V5h1V4h1V3h1Z"/>
+    <path fill="#5384e0" d="M21 5h1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1v-1h1V9h1V8h1V7h1V6h1Z"/>
+    <path fill="#8c9ded" d="M6 15h3v3H8v1H7v1H6v1H3v-3h1v-1h1v-1h1Z"/>
+    <path fill="#ffbf54" d="M3 10h2v1h1v1h1v1h2v2h2v2h1v1h1v1h1v2h-3v-1h-1v-1H9v-1H8v-1H7v-1H6v-1H5v-1H4v-1H3ZM2 18h2v1h1v1h1v2H3v-1H2Z"/>
+    <path fill="#ffedac" d="M3 10h2v2H3Zm2 2h2v1H5Zm5 5h1v1h-1Zm1 1h2v2h-2ZM2 18h2v2H2ZM7 2h1v2h2v1H8v2H7V5H5V4h2Z"/>
+    <path fill="#294276" d="M6 13h5v5H6Z"/>
+    <path fill="#8bc7ff" d="M7 14h3v3H7Zm12 0h1v1h1v1h-1v1h-1v-1h-1v-1h1Z"/>
+    <path fill="white" d="M7 14h2v1H7Z"/>
+  </g>
+  <g font-family="'Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif">
+    <text x="77" y="26" font-size="16" font-weight="700" letter-spacing="-.3" fill="white">모드 매니저 다운로드</text>
+    <text x="77" y="44" font-size="12.5" font-weight="500" fill="#e0eaff">Download for Windows x64</text>
+  </g>
+  <path d="M245 14v32" stroke="white" stroke-opacity=".27"/>
+  <path d="M272 19v14m-6-6 6 6 6-6m-15 7v5h18v-5" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
